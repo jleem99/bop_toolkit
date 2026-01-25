@@ -430,7 +430,7 @@ def get_split_params(datasets_path, dataset_name, split, split_type=None):
         exts = {
             "rgb": ".jpg",
             "gray1": ".jpg",
-            "gray2": "jpg",
+            "gray2": ".jpg",
         }
 
         if split == "test":
